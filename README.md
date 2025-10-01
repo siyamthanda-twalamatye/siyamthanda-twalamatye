@@ -1,16 +1,19 @@
-## Hi there 👋
+👋 **Hi, I’m Siyamthanda Twalamatye**
 
-<!--
-**siyamthanda-twalamatye/siyamthanda-twalamatye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Diploma student at Belgium Campus iTversity
 
-Here are some ideas to get you started:
+🌱 Passionate about AI, Full-Stack Development, and Innovative Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Seeking internship/graduate opportunities in software development & IT support
+
+🚀 **Skills**
+
+Programming: Python, Java, C#, JavaScript, SQL
+
+Web Development: React, Node.js, Express, MongoDB, HTML, CSS, JavaScript
+
+Tools: Git, Docker, NetBeans, VS Code, Visual Studio
+
+Cloud & Databases: MongoDB Atlas, PostgreSQL
+
+✨ Always learning, building, and exploring new technologies!
